@@ -3,3 +3,9 @@
 http://www.makeuseof.com/tag/7-operating-systems-you-can-run-with-raspberry-pi/
 
 http://habrahabr.ru/sandbox/66194/
+
+Виртуалка:
+
+http://xecdesign.com/qemu-emulating-raspberry-pi-the-easy-way/
+
+http://www.raspberrypi.org/forums/viewtopic.php?f=5&t=5743
