@@ -9,3 +9,7 @@ http://habrahabr.ru/sandbox/66194/
 http://xecdesign.com/qemu-emulating-raspberry-pi-the-easy-way/
 
 http://www.raspberrypi.org/forums/viewtopic.php?f=5&t=5743
+
+
+BT-соединение Arduino и Raspberry Pi:
+http://www.uugear.com/portfolio/bluetooth-communication-between-raspberry-pi-and-arduino/
