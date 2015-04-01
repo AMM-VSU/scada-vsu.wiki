@@ -16,3 +16,4 @@
 ##Первый запуск и настройка
 - http://www.raspberrypi.org/downloads/
 - http://habrahabr.ru/post/149890/
+- http://chingachgook.net/raspberry-pi/raspberry-pi-pervyj-zapusk.html
