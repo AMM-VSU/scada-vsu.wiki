@@ -18,3 +18,6 @@
 - http://habrahabr.ru/post/149890/
 - http://chingachgook.net/raspberry-pi/raspberry-pi-pervyj-zapusk.html
 - https://gist.github.com/hofmannsven/9132419
+
+##Полезные команды
+df - узнать свободное место на SD-карте
