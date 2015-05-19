@@ -7,3 +7,7 @@ http://www.mono-project.com/docs/web/aspnet/
 http://habrahabr.ru/post/121159/
 
 http://devimpress.com/archives/278
+
+ASP.NET5:
+
+http://www.hanselman.com/blog/HowToRunASPNET5Beta3OrGoLangOnARaspberryPi2.aspx
