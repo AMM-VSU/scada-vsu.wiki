@@ -21,3 +21,5 @@ XSP:
 http://serverfault.com/questions/202150/how-to-install-mono-xsp-as-a-daemon-on-debian
 
 sudo mono-xsp4-admin add --path=/etc/scada/ScadaWeb --app=scada
+
+/etc/default/mono-xsp4 - настройки по умолчанию
